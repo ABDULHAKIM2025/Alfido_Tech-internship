@@ -1,0 +1,24 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>Random Background Color</title>
+	<link rel="stylesheet" href="style.css">
+	<style>
+		body { transition: background-color 300ms ease; }
+		#colorBtn { padding: 12px 20px; font-size:16px; cursor:pointer; }
+		#colorLabel { margin-left: 12px; font-family:monospace; }
+		.container { display:flex; align-items:center; justify-content:center; height:100vh; gap:12px; }
+	</style>
+</head>
+<body>
+	<div class="container">
+		<button id="colorBtn" type="button">Change Background Color</button>
+		<span id="colorLabel" aria-live="polite"></span>
+	</div>
+
+	<script src="script.js"></script>
+</body>
+</html>

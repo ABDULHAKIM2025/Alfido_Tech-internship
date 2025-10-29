@@ -1,0 +1,126 @@
+/* Simple styling for the to-do app */
+:root {
+    --bg: #f7f7fb;
+    --card: #ffffff;
+    --accent: #4f46e5;
+    --muted: #6b7280;
+    --danger: #ef4444
+}
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    font-family: Segoe UI, Roboto, Arial, sans-serif;
+    background: var(--bg);
+    margin: 0;
+    padding: 2rem;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    min-height: 100vh
+}
+
+.container {
+    width: 100%;
+    max-width: 640px;
+    background: var(--card);
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(235, 236, 241, 0.06)
+}
+
+h1 {
+    margin: 0 0 0.75rem 0;
+    font-size: 1.5rem;
+    color: #b6bfd4
+}
+
+form {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1rem
+}
+
+#task-input {
+    flex: 1;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid #c4c9d2;
+    border-radius: 8px;
+    font-size: 1rem
+}
+
+#add-btn {
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    padding: 0 1rem;
+    border-radius: 8px;
+    cursor: pointer
+}
+
+#add-btn:hover {
+    filter: brightness(0.95)
+}
+
+#task-list {
+    list-style: none;
+    padding: 0;
+    margin: 0
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.6rem 0.75rem;
+    border-bottom: 1px solid #f1f5f9
+}
+
+.task-text {
+    color: #1c1e24
+}
+
+.delete-btn {
+    background: transparent;
+    border: none;
+    color: var(--danger);
+    font-size: 1rem;
+    cursor: pointer;
+    padding: 0.25rem;
+    border-radius: 6px
+}
+
+.delete-btn:hover {
+    background: rgba(239, 68, 68, 0.08)
+}
+
+.hint {
+    margin-top: 1rem;
+    color: var(--muted);
+    font-size: 0.9rem
+}
+
+.visually-hidden {
+    position: absolute !important;
+    height: 1px;
+    width: 1px;
+    overflow: hidden;
+    clip: rect(1px, 1px, 1px, 1px);
+    white-space: nowrap
+}
+
+@media (prefers-color-scheme:dark) {
+    :root {
+        --bg: #4a5f88;
+        --card: #294070;
+        --accent: #7c3aed;
+        --muted: #000000;
+        --danger: #f97316
+    }
+
+    body {
+        color: #e6eef7
+    }
+}
